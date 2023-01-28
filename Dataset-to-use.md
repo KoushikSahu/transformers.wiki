@@ -1,0 +1,2 @@
+Datasets considered in this repository:
+- Tiny Shakespear: because Andrej Karpathy used it in his youtube video [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=3760s)
